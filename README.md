@@ -293,6 +293,49 @@ npm run build
 cd backend
 npm start
 ```
+## 📸 Screenshots
+
+* **Ligin:**
+  
+<img width="1843" height="905" alt="Screenshot 2026-06-03 162742" src="https://github.com/user-attachments/assets/e0dd1c05-4b04-4562-a444-3def5ee0bbf4" />
+
+* **Register:**
+ 
+<img width="1853" height="908" alt="Screenshot 2026-06-03 162756" src="https://github.com/user-attachments/assets/610fb2a4-423f-474a-b530-526d87deb962" />
+
+* **Student Dashboard:**
+  
+<img width="1851" height="896" alt="Screenshot 2026-06-03 162831" src="https://github.com/user-attachments/assets/ea0d7743-f2b4-41ea-92ce-9fe751d78197" />
+
+* **Machings:**
+  
+<img width="1850" height="906" alt="Screenshot 2026-06-03 162901" src="https://github.com/user-attachments/assets/e2fe53c9-0b97-49ac-9685-898773741ceb" />
+
+* **Messages:**
+  
+<img width="1847" height="906" alt="Screenshot 2026-06-03 162923" src="https://github.com/user-attachments/assets/2e3464cc-b4c9-4cbf-b51d-affd003c4a70" />
+
+* **Dashboard:**
+  
+<img width="1843" height="903" alt="Screenshot 2026-06-03 162959" src="https://github.com/user-attachments/assets/b98401e2-9b79-4c30-9225-5eb5d3afad92" />
+
+* **ChatBot:**
+  
+<img width="1848" height="909" alt="Screenshot 2026-06-03 163029" src="https://github.com/user-attachments/assets/34a392fb-36bb-43e4-9e94-31e1bbe36306" />
+
+* **Admin Dashboard:**
+  
+<img width="1849" height="911" alt="Screenshot 2026-06-03 163108" src="https://github.com/user-attachments/assets/95d2a100-7faf-495e-ad0b-6ddc10d697a4" />
+
+* **Usres:**
+  
+<img width="1848" height="910" alt="Screenshot 2026-06-03 163122" src="https://github.com/user-attachments/assets/18b26538-6ac7-4ea2-9a85-5608bf59c124" />
+
+* **Volunteer :**
+ 
+<img width="1852" height="907" alt="Screenshot 2026-06-03 163150" src="https://github.com/user-attachments/assets/62c06a72-f22e-4397-b9a3-d679b7f81173" />
+
+
 
 ## 👥 Contributors
 

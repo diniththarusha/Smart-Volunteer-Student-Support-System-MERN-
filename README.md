@@ -1,5 +1,10 @@
 # 🎓 Volunteer-Based Academic Support & Smart Matching Platform
 
+![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=20232A) ![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Realtime-Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+A full-stack academic support platform that connects students with volunteer tutors. It brings together volunteer discovery, study-support requests, ratings and reviews, and real-time communication in one application.
+
+
 A comprehensive educational volunteer platform that connects students with volunteer tutors for study support, featuring intelligent matching, real-time communication, ratings and reviews, and administrative oversight.
 
 ## 🌟 Features
@@ -89,7 +94,7 @@ ITPM-PROJECT/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/diniththarusha/Smart-Volunteer-Student-Support-System-MERN-.git
    cd ITPM-PROJECT
    ```
 
@@ -295,7 +300,7 @@ npm start
 ```
 ## 📸 Screenshots
 
-* **Ligin:**
+* **Login:**
   
 <img width="1843" height="905" alt="Screenshot 2026-06-03 162742" src="https://github.com/user-attachments/assets/e0dd1c05-4b04-4562-a444-3def5ee0bbf4" />
 
@@ -307,7 +312,7 @@ npm start
   
 <img width="1851" height="896" alt="Screenshot 2026-06-03 162831" src="https://github.com/user-attachments/assets/ea0d7743-f2b4-41ea-92ce-9fe751d78197" />
 
-* **Machings:**
+* **Matching:**
   
 <img width="1850" height="906" alt="Screenshot 2026-06-03 162901" src="https://github.com/user-attachments/assets/e2fe53c9-0b97-49ac-9685-898773741ceb" />
 
@@ -327,7 +332,7 @@ npm start
   
 <img width="1849" height="911" alt="Screenshot 2026-06-03 163108" src="https://github.com/user-attachments/assets/95d2a100-7faf-495e-ad0b-6ddc10d697a4" />
 
-* **Usres:**
+* **Users:**
   
 <img width="1848" height="910" alt="Screenshot 2026-06-03 163122" src="https://github.com/user-attachments/assets/18b26538-6ac7-4ea2-9a85-5608bf59c124" />
 
